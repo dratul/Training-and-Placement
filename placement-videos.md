@@ -25,3 +25,7 @@ Briefly describe the topic and who may find it useful.
 ```
 
 Check that the video is available and relevant before adding it. Do not infer its subject from the thumbnail alone.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

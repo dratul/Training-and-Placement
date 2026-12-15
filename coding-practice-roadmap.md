@@ -47,3 +47,7 @@ Keep a simple record for each practice problem:
 |  |  |  |  |  |  |
 
 Do not treat this tracker as a score. Use it to decide what to review next.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

@@ -46,3 +46,7 @@ The score is a prompt for discussion, not an objective measure of ability.
 - Keep feedback confidential unless the candidate agrees to share it.
 
 After the session, choose one topic and one communication habit to practice before the next mock interview.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

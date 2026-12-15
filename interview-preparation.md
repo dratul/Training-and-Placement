@@ -51,3 +51,7 @@ For each answer, practice being concise, then invite a follow-up question. Avoid
 ## After practice interviews
 
 Record questions that were difficult, concepts to revisit, and one communication habit to improve. Revisit those topics before the next practice session.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

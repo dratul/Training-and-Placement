@@ -35,3 +35,7 @@ If you do not have a measured outcome, describe the delivered feature or demonst
 ## Final review
 
 Ask a trusted peer to check whether the resume is easy to scan and whether every claim is clear and supportable. A clear resume helps readers understand your experience; it cannot guarantee an interview or bypass an employer's application process.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

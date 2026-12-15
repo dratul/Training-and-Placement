@@ -102,3 +102,7 @@ Use the guides below as a starting point and adapt them to your target roles.
 - [LinkedIn](https://www.linkedin.com/company/tpcbiet/)
 - [Facebook](https://www.facebook.com/tpcbietsss)
 - [WhatsApp channel](https://whatsapp.com/channel/0029VaEufoh77qVWyvuClS3C)
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

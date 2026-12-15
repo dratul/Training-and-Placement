@@ -28,3 +28,7 @@ Contributions that make placement preparation more accurate, practical, and acce
 4. Open a pull request describing what changed and why; include sources for new factual content.
 
 For a small correction, explain the issue and the proposed change clearly. Please be respectful and constructive when reviewing contributions.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.

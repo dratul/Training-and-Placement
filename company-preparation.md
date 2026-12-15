@@ -37,3 +37,7 @@ Prepare to explain relevant projects and skills truthfully. Do not assume one ca
 ## After applying
 
 Record the application date, role, official contact or application link, and any follow-up date. Keep copies of the job description and your submitted materials so you can prepare consistently.
+
+---
+
+Content created and maintained by Dr Atul Kumar Dwivedi (**placement mentor BIET Jhansi**). If you have any questions or suggestions, please contact him.
