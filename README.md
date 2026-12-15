@@ -2,7 +2,7 @@
 This repository is to prepare students for better placement
 ### [Linkedin](https://www.linkedin.com/company/tpcbiet/), [Facebook](https://www.facebook.com/tpcbietsss), [whatsapp](https://whatsapp.com/channel/0029VaEufoh77qVWyvuClS3C)
 
-### [Placement videos](placement-videos.html)
+### [Placement videos](placement-videos.md)
 
 ## Pre-preparation
 
