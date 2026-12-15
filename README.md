@@ -1,5 +1,7 @@
 # Training for Placement
 
+**Dr Atul Kumar Dwivedi, placement mentor BIET Jhansi**
+
 Resources and guidance to help BIET Jhansi students prepare for internships, interviews, and campus placements.
 
 ## Quick navigation

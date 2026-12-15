@@ -1,5 +1,7 @@
 # Resume and LinkedIn guide
 
+**Dr Atul Kumar Dwivedi, placement mentor BIET Jhansi**
+
 Present your experience accurately and make it easy for a recruiter to understand your fit for a role. Tailor the emphasis to the opportunity, but never add skills, responsibilities, or results you cannot support.
 
 ## Resume checklist

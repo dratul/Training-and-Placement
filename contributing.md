@@ -1,5 +1,7 @@
 # Contributing
 
+**Dr Atul Kumar Dwivedi, placement mentor BIET Jhansi**
+
 Contributions that make placement preparation more accurate, practical, and accessible are welcome.
 
 ## Ways to contribute

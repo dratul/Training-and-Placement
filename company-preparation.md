@@ -1,5 +1,7 @@
 # Company and role preparation
 
+**Dr Atul Kumar Dwivedi, placement mentor BIET Jhansi**
+
 Use this worksheet to prepare for a specific opportunity using current, verifiable information. Hiring processes, role requirements, and interview stages can change; confirm details with the employer's official careers page or recruiter.
 
 ## Opportunity notes

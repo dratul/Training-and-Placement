@@ -1,5 +1,7 @@
 # Mock interview guide
 
+**Dr Atul Kumar Dwivedi, placement mentor BIET Jhansi**
+
 Mock interviews help you practice explaining your reasoning and identify topics to review. They are practice, not a prediction of a particular employer's interview.
 
 ## Set up a session
