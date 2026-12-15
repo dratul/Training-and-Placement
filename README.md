@@ -2,6 +2,8 @@
 This repository is to prepare students for better placement
 ### [Linkedin](https://www.linkedin.com/company/tpcbiet/), [Facebook](https://www.facebook.com/tpcbietsss), [whatsapp](https://whatsapp.com/channel/0029VaEufoh77qVWyvuClS3C)
 
+### [Placement videos](placement-videos.html)
+
 ## Pre-preparation
 
 ## year-wise placement-preparation plan for an undergraduate engineering student at BIET Jhansi

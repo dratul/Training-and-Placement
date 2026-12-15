@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Placement Videos | Training for Placement</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: #172033;
+      background: #f5f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(100% - 40px, 1040px);
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+
+    .intro {
+      margin: 24px 0 32px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #2457d6;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 3.6rem);
+      letter-spacing: -0.045em;
+      line-height: 1.08;
+    }
+
+    .intro p:last-child {
+      max-width: 580px;
+      margin: 16px 0 0;
+      color: #5d687b;
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+
+    .video-card {
+      max-width: 740px;
+      overflow: hidden;
+      border: 1px solid #e3e8f1;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 0 18px 50px rgb(23 32 51 / 8%);
+    }
+
+    .thumbnail {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      background: #111827;
+      aspect-ratio: 16 / 9;
+    }
+
+    .thumbnail img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.88;
+      transition: opacity 180ms ease, transform 250ms ease;
+    }
+
+    .thumbnail:hover img,
+    .thumbnail:focus-visible img {
+      opacity: 1;
+      transform: scale(1.025);
+    }
+
+    .play-button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: grid;
+      width: 76px;
+      height: 54px;
+      place-items: center;
+      border-radius: 16px;
+      background: #e62117;
+      color: #fff;
+      transform: translate(-50%, -50%);
+      transition: background 180ms ease, transform 180ms ease;
+    }
+
+    .thumbnail:hover .play-button,
+    .thumbnail:focus-visible .play-button {
+      background: #c91d14;
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    .play-button svg {
+      width: 25px;
+      height: 25px;
+      margin-left: 3px;
+      fill: currentColor;
+    }
+
+    .video-info {
+      padding: 24px 28px 28px;
+    }
+
+    .video-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: #2457d6;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .video-info p {
+      margin: 8px 0 0;
+      color: #68758a;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        width: min(100% - 28px, 1040px);
+        padding-top: 28px;
+      }
+
+      .intro {
+        margin-top: 40px;
+      }
+
+      .video-card {
+        border-radius: 15px;
+      }
+
+      .video-info {
+        padding: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="eyebrow">Learn and prepare</p>
+      <h1>Placement videos</h1>
+      <p>Watch helpful videos as you build the skills and confidence to get ready for placements.</p>
+    </header>
+
+    <section aria-label="Placement preparation videos">
+      <article class="video-card">
+        <a
+          class="thumbnail"
+          href="https://www.youtube.com/watch?v=kaULIsn6mf8"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch placement preparation video on YouTube"
+        >
+          <img
+            src="https://img.youtube.com/vi/kaULIsn6mf8/hqdefault.jpg"
+            alt="Thumbnail preview for the placement preparation video"
+            loading="lazy"
+          >
+          <span class="play-button" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M8 5v14l11-7z"></path>
+            </svg>
+          </span>
+        </a>
+        <div class="video-info">
+          <span class="video-label">Placement preparation</span>
+          <h2>Placement preparation video</h2>
+          <p>Open the video on YouTube to watch.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
